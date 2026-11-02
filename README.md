@@ -1,92 +1,80 @@
-# 🧭 Menu Looping System (Python)
+# Menu Looping Utility in Python
 
-A simple **Python terminal-based menu program** that allows users to check grades, view their Certificate of Registration (COR), or exit the system — all in a looped menu interface.  
-This project demonstrates **menu looping**, **conditional logic**, and **use of Colorama for text styling**.
+[![Python Version](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg?style=flat-square)](https://github.com/cymriccc/Menu-Looping-Python-/graphs/commit-activity)
 
----
-
-## 💡 Features
-- 🧮 **Check Grades** — Displays predefined student grades by ID.  
-- 🪪 **Check COR** — Shows basic enrollment details for the entered student.  
-- 🚪 **Exit Option** — Gracefully ends the program.  
-- 🎨 **Colorful Output** — Uses `colorama` for colored text in the terminal.  
-- 🔁 **Looping Menu** — Automatically returns to the menu until the user exits.
+A lightweight, robust command-line interface (CLI) pattern designed for persistent console menu navigation, state management, and input validation in Python applications.
 
 ---
 
-## 📦 Installation
+## Overview
 
-1. **Clone or Download** this repository.  
-   ```bash
-   git clone https://github.com/<your-username>/MenuLooping.py.git
-   ```
-   *(or simply download the ZIP file and extract it)*
-
-2. **Navigate** to the project folder:
-   ```bash
-   cd MenuLooping
-   ```
-
-3. **Install dependencies** (requires Python 3):
-   ```bash
-   pip install colorama
-   ```
-
-4. **Run the program**:
-   ```bash
-   python MenuLooping.py
-   ```
+`Menu-Looping-Python-` provides a clean, extensible architectural pattern for terminal-based applications that require continuous user interaction. Built around defensive input handling and loop control, it prevents unexpected crashes from invalid user inputs while maintaining a clean execution flow.
 
 ---
 
-## 🧰 Requirements
-- Python 3.8 or higher  
-- `colorama` library (`pip install colorama`)
+## Key Features
+
+* **Persistent Execution Loop**: Keeps the application active until the user explicitly selects the exit route.
+* **Defensive Input Sanitization**: Handles non-integer inputs, out-of-bounds options, and unexpected string entries gracefully.
+* **Modular Option Handling**: Clean separation of menu logic using control flow structures (`if/elif/else` or `match/case`).
+* **Cross-Platform Compatibility**: Compatible with Windows (PowerShell/CMD), macOS, and Linux terminal environments.
 
 ---
 
-## 🧠 How It Works
-- Displays a looping text-based menu.  
-- Prompts the user to select an option (1–3).  
-- Processes the input:
-  - **1 → Check Grades**
-  - **2 → Check COR**
-  - **3 → Exit**
-- Invalid inputs display an error message and return to the menu.
+## Repository Structure
 
----
-
-## 🧑‍💻 Example Output
-
-```
-====================
-    Menu Looping
-====================
-
-Menu:
-1. Check Grades
-2. Check COR (Certificate of Registration)
-3. Exit
-
-Enter your choice (1-3): 1
-You selected: Check Grades
-Enter your name: Carlo
-Enter your student ID: 1055147
-
-Hello, Carlo (ID: 1055147)! Here are your grades:
-Math: 88
-Science: 95
-History: 92
+```text
+Menu-Looping-Python-/
+├── main.py          # Primary entry point & menu looping engine
+├── README.md        # Technical documentation
+└── .gitignore       # Python tracking exclusions (__pycache__, bytecode)
 ```
 
 ---
 
-## 🪪 Author
-**Carlo**  
-🎓 BSIT-MWA Freshman @ National University – MOA  
-💻 Interested in Python, web, and mobile development
+## Getting Started
+
+### Prerequisites
+
+* **Python 3.8+** installed on your system.
+
+### Installation & Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/cymriccc/Menu-Looping-Python-.git
+   cd Menu-Looping-Python-
+   ```
+
+2. **Execute the script:**
+   ```bash
+   python main.py
+   ```
 
 ---
 
-## 📄 License
-This project is open source and available under the [MIT License](LICENSE).
+## Usage Example
+
+```text
+========================================
+           SYSTEM MAIN MENU             
+========================================
+[1] Execute Option One
+[2] Execute Option Two
+[3] View Configuration
+[0] Exit Application
+========================================
+Select an option [0-3]: 
+```
+
+---
+
+## License
+
+Distributed under the **MIT License**. See `LICENSE` for more information.
+
+---
+
+**Author**: [@cymriccc](https://github.com/cymriccc)
